@@ -1,0 +1,47 @@
+# 智慧水务供水管网系统 — Spring Boot 公共配置
+# 本地启动所需的配置由环境变量提供
+
+server:
+  port: 8081
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: waterpipe_detection-backend
+  profiles:
+    default: product
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 25MB
+
+logging:
+  level:
+    root: INFO
+    com.waternet: INFO
+    org.springframework: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
+
+mybatis-plus:
+  # 实体用 UUID 作为主键（repair_order.order_id 等），TypeHandler 在项目自带的 common.mybatis 包。
+  type-handlers-package: com.waternet.backend.common.mybatis
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: ASSIGN_ID
+      # PostgreSQL 中 is_delete 是 boolean 列。MyBatis-Plus 3.5.9 默认渲染
+      # `is_delete = 0` / `is_delete = 1`，与 boolean 不兼容（PG 报
+      # "operator does not exist: boolean = integer"）。
+      # 把默认值改成 true / false 字符串后，渲染为 `is_delete = false` / `is_delete = true`。
+      logic-delete-field: is_delete
+      logic-delete-value: "true"
+      logic-not-delete-value: "false"

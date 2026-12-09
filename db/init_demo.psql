@@ -1,0 +1,30 @@
+\set ON_ERROR_STOP on
+\encoding UTF8
+
+-- Only initialize the dedicated empty demo database named in the README.
+DO $$
+BEGIN
+    IF current_database() <> 'waternet_demo' OR EXISTS (
+        SELECT 1 FROM pg_tables WHERE schemaname = 'public' AND tablename <> 'spatial_ref_sys'
+    ) THEN
+        RAISE EXCEPTION 'Use a fresh empty waternet_demo database';
+    END IF;
+END $$;
+
+\ir rebuild_database.sql
+\ir risk_p0_migration.sql
+\ir risk_permission_migration.sql
+\ir repair_order_photo_migration.sql
+\ir repair_order_ai_evidence_migration.sql
+\ir p1_knowledge_base_migration.sql
+\ir p1_risk_disposition_migration.sql
+\ir p1_rule_config_migration.sql
+\ir p1_pipe_attr_revision_migration.sql
+\ir p1_order_closed_loop_migration.sql
+\ir p1_order_completion_migration.sql
+\ir p2_event_rank_migration.sql
+\ir p2_gis_geometry_edit_migration.sql
+\ir p2_gis_geometry_reset_migration.sql
+\ir agent_qa_migration.sql
+\ir p3_productization.sql
+\ir demo_seed.sql

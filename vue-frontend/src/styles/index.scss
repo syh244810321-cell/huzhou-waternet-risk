@@ -1,0 +1,346 @@
+@use './variables.scss' as *;
+
+/* ============================================================================
+ * Element Plus 浅色主题映射（深海科技）
+ *
+ * EP 默认就是浅色，这里把 --el-* 整体改写到深海蓝 + 冷灰的令牌上，
+ * 表格 / 表单 / 弹窗 / 分页 / 下拉全部自动跟随。
+ * ========================================================================== */
+:root {
+  /* 主色 */
+  --el-color-primary: #{$primary-color};
+  --el-color-primary-light-3: #{$primary-hover};
+  --el-color-primary-light-5: #5aa5e8;
+  --el-color-primary-light-7: #a8ccec;
+  --el-color-primary-light-8: #c7ddf5;
+  --el-color-primary-light-9: #{$primary-bg};
+  --el-color-primary-dark-2: #{$primary-active};
+
+  /* 状态色 */
+  --el-color-success: #{$success};
+  --el-color-warning: #{$warning};
+  --el-color-danger: #{$danger};
+  --el-color-error: #{$danger};
+  --el-color-info: #{$text-secondary};
+
+  /* 背景 */
+  --el-bg-color: #{$bg-panel};
+  --el-bg-color-page: #{$bg-base};
+  --el-bg-color-overlay: #{$bg-panel};
+
+  /* 文字 */
+  --el-text-color-primary: #{$text-primary};
+  --el-text-color-regular: #334155;
+  --el-text-color-secondary: #{$text-secondary};
+  --el-text-color-placeholder: #{$text-tertiary};
+  --el-text-color-disabled: #cbd5e1;
+
+  /* 描边 */
+  --el-border-color: #{$border-strong};
+  --el-border-color-light: #{$border-color};
+  --el-border-color-lighter: #eef2f7;
+  --el-border-color-extra-light: #f1f5f9;
+
+  /* 填充 */
+  --el-fill-color-light: #f8fafc;
+  --el-fill-color-lighter: #fafbfd;
+  --el-fill-color-blank: #ffffff;
+
+  /* 圆角与字体 */
+  --el-border-radius-base: #{$card-radius-sm};
+  --el-border-radius-small: 6px;
+  --el-font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
+  /* 自定义令牌：给页面 scoped 样式复用，避免再散落硬编码色值 */
+  --wn-primary: #{$primary-color};
+  --wn-primary-bg: #{$primary-bg};
+  --wn-bg-panel: #{$bg-panel};
+  --wn-bg-panel-2: #{$bg-panel-2};
+  --wn-bg-inset: #{$bg-inset};
+  --wn-border: #{$border-color};
+  --wn-text-1: #{$text-primary};
+  --wn-text-2: #{$text-secondary};
+  --wn-text-3: #{$text-tertiary};
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: $bg-base;
+  color: $text-primary;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: $primary-color;
+  text-decoration: none;
+  transition: color 0.15s;
+
+  &:hover {
+    color: $primary-hover;
+  }
+}
+
+/* ---------- 滚动条 ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+
+  &:hover {
+    background: #94a3b8;
+  }
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ============================================================================
+ * 全局布局类（深海科技 · 浅色工作区）
+ * ========================================================================== */
+
+.page-container {
+  padding: 20px 24px 28px;
+}
+
+/* 面板：白卡 + 细描边 + 柔影 */
+.page-card {
+  position: relative;
+  background: $bg-panel;
+  border: 1px solid $border-color;
+  border-radius: $card-radius;
+  padding: 18px 20px;
+  box-shadow: $card-shadow;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: $text-primary;
+
+    /* 标题左侧短竖条 */
+    &::before {
+      content: '';
+      flex: 0 0 auto;
+      width: 3px;
+      height: 15px;
+      border-radius: 2px;
+      background: $primary-color;
+    }
+  }
+}
+
+.page-desc {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: $text-secondary;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+/* 筛选条：独立于表格的一块 */
+.filter-card {
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 168px;
+
+  label {
+    font-size: 12px;
+    color: $text-secondary;
+  }
+
+  &--wide {
+    width: 240px;
+  }
+}
+
+.filter-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+/* 表格容器 */
+.table-card {
+  padding: 10px 20px 18px;
+}
+
+/* Bento 网格：可选排布工具 */
+.bento {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  margin-bottom: 14px;
+}
+
+.bento__col-3 {
+  grid-column: span 3;
+}
+.bento__col-4 {
+  grid-column: span 4;
+}
+.bento__col-5 {
+  grid-column: span 5;
+}
+.bento__col-6 {
+  grid-column: span 6;
+}
+.bento__col-7 {
+  grid-column: span 7;
+}
+.bento__col-8 {
+  grid-column: span 8;
+}
+.bento__col-12 {
+  grid-column: span 12;
+}
+
+@media (max-width: 1280px) {
+  .bento__col-3,
+  .bento__col-4,
+  .bento__col-5 {
+    grid-column: span 6;
+  }
+  .bento__col-7,
+  .bento__col-8 {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 820px) {
+  .bento > [class*='bento__col-'] {
+    grid-column: span 12;
+  }
+}
+
+.map-container {
+  width: 100%;
+  height: calc(100vh - 240px);
+  min-height: 460px;
+  border-radius: $card-radius-sm;
+  overflow: hidden;
+  border: 1px solid $border-color;
+  background: #dde7f0;
+}
+
+.ol-map {
+  width: 100%;
+  height: 100%;
+}
+
+/* 等宽小标签：ID / IP / 机器串 */
+.cell-code {
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 12px;
+  color: $text-secondary;
+  background: $bg-inset;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+
+.cell-strong {
+  font-weight: 600;
+  color: $text-primary;
+}
+
+/* ============================================================================
+ * Element Plus 细节打磨
+ * ========================================================================== */
+
+.el-card {
+  border-radius: $card-radius;
+  border-color: $border-color;
+}
+
+.el-table {
+  --el-table-border-color: #f1f5f9;
+  --el-table-header-bg-color: #{$bg-panel-2};
+  --el-table-header-text-color: #{$text-secondary};
+
+  th.el-table__cell {
+    color: $text-secondary;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .el-table__cell {
+    padding: 11px 0;
+  }
+}
+
+.el-button {
+  font-weight: 500;
+}
+
+.el-tag {
+  border-radius: 6px;
+}
+
+.el-pagination {
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.el-dialog,
+.el-drawer {
+  border-radius: $card-radius;
+}
+
+.el-descriptions {
+  --el-descriptions-item-bordered-label-background: #{$bg-panel-2};
+}

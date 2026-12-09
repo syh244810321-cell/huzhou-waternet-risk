@@ -1,0 +1,62 @@
+/**
+ * 全局设计令牌 —— 「深海科技」（浅色内容区 + 深海侧栏）
+ *
+ * 范式：224px 深海蓝侧栏 + 白色顶栏 + 冷灰工作区 + 白色卡片。
+ * 与数字大屏 /screen（独立深色）同源同血统：主色都取自深海蓝系。
+ *
+ * 变量名与深色实验版保持兼容（$bg-panel / $text-* / $sidebar-* 等），
+ * 页面里的 @use 引用和 var(--wn-*) 引用都不用改，只翻值。
+ */
+
+/* ---------- 主色（深海蓝） ---------- */
+$primary-color: #185fa5;
+$primary-hover: #378add;
+$primary-active: #0c447c;
+$primary-bg: #e6f1fb;
+$primary-border: #b5d4f4;
+
+/* ---------- 浅色分层 ---------- */
+$bg-panel-2: #f8fafc; // 次级面板 / 悬停 / 表头
+$bg-panel: #ffffff; // 卡片 / 面板
+$bg-base: #f1f5f9; // 页面底
+$bg-inset: #f1f5f9; // 内嵌区（代码块、树、内嵌小卡）
+
+/* ---------- 描边 ---------- */
+$border-color: #e2e8f0;
+$border-strong: #cbd5e1;
+
+/* ---------- 文字 ---------- */
+$text-primary: #0f172a;
+$text-secondary: #64748b;
+$text-tertiary: #94a3b8;
+$text-inverse: #ffffff;
+
+/* ---------- 状态色（浅底上的标准色） ---------- */
+$success: #16a34a;
+$warning: #d97706;
+$danger: #dc2626;
+$info: #185fa5;
+$teal: #0f6e56;
+
+/* ---------- 兼容旧变量名 ---------- */
+$page-bg: $bg-base;
+$card-bg: $bg-panel;
+$card-border: $border-color;
+$card-radius: 10px;
+$card-radius-sm: 8px;
+$card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.06);
+$card-shadow-hover: 0 2px 4px rgba(15, 23, 42, 0.06), 0 8px 20px rgba(15, 23, 42, 0.1);
+
+/* ---------- 侧栏（深海渐变） ---------- */
+$sidebar-bg: #04253f;
+$sidebar-bg-deep: #02192b;
+$sidebar-active: #185fa5;
+$sidebar-text: #93b8d9;
+$sidebar-text-active: #ffffff;
+$sidebar-divider: rgba(147, 184, 217, 0.16);
+$sidebar-hover-bg: rgba(55, 138, 221, 0.16);
+
+/* ---------- 尺寸 ---------- */
+$sidebar-width: 224px;
+$topbar-height: 58px;
+$topnav-height: $topbar-height; // 兼容引用

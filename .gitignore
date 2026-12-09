@@ -1,0 +1,30 @@
+# Runtime and local credentials
+.env
+.env.*
+!.env.example
+*.env
+*.env.local
+!*.env.example
+*.pem
+*.key
+*.log
+local-runtime/
+runtime/
+node_modules/
+dist/
+target/
+.venv/
+__pycache__/
+*.py[cod]
+# Privately provided source data, model bundles and backups
+/data/*
+!/data/README.md
+/models/*
+!/models/README.md
+*.xlsx
+*.xls
+*.dump
+*.joblib
+*.cbm
+*.zip
+*.tar.gz

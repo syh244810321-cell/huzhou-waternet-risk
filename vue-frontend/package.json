@@ -1,0 +1,38 @@
+{
+  "name": "vue-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "智慧供水管网管理系统 Vue 前端（第二阶段）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@antv/l7": "^2.22.0",
+    "@antv/l7-component": "^2.22.0",
+    "@antv/l7-maps": "^2.22.0",
+    "@element-plus/icons-vue": "^2.3.2",
+    "axios": "^1.17.0",
+    "cesium": "^1.145.0",
+    "echarts": "^6.1.0",
+    "element-plus": "^2.14.2",
+    "ol": "^10.9.0",
+    "pinia": "^3.0.4",
+    "proj4": "^2.11.0",
+    "sass": "^1.101.0",
+    "shapefile": "^0.6.6",
+    "vite-plugin-cesium": "^1.2.23",
+    "vue": "^3.5.34",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.3",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vue-tsc": "^3.2.8"
+  }
+}

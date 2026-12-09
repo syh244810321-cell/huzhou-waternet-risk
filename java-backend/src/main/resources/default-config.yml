@@ -1,0 +1,13 @@
+# 压力调度 - 默认配置（只读，程序启动时加载，代码不做写入）
+pressure-default:
+  # 全局通用参数
+  global-upper: 1.6      # 管网压力上限(MPa)
+  global-lower: 0.2      # 管网压力下限(MPa)
+  fluctuate-tol: 0.1     # 压力波动容忍值(MPa)
+  global-flow-upper: 500.0  # 管网流量上限(m³/h)
+  global-flow-lower: 30.0   # 管网流量下限(m³/h)
+  flow-fluctuate-tol: 20.0  # 流量波动容忍值(m³/h)
+  # DMA 分区默认参数（新建分区时沿用此模板）
+  zone-upper: 1.5        # 分区压力上限(MPa)
+  zone-lower: 0.3        # 分区压力下限(MPa)
+  zone-status: true      # 分区参数默认状态：true 启用 / false 禁用

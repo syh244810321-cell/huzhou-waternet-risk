@@ -1,0 +1,30 @@
+# Deployment profile: all private values come from the process environment.
+server:
+  address: 127.0.0.1
+  port: 18081
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 8000
+waternet:
+  jwt:
+    secret: ${WATERNET_JWT_SECRET}
+  product:
+    model-url: ${WATERNET_PRODUCT_MODEL_URL:http://127.0.0.1:18090}
+    model-token: ${WATERNET_PRODUCT_MODEL_TOKEN}
+  agent:
+    enabled: true
+    base-url: ${WATERNET_AGENT_BASE_URL:http://127.0.0.1:18091}
+  iot:
+    enabled: false
+    demo-seed:
+      enabled: false
+  zmq:
+    enabled: false
+  photo-ai:
+    base-url: ${WATERNET_PHOTO_AI_BASE_URL:http://127.0.0.1:18092}

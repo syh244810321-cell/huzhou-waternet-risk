@@ -1,0 +1,703 @@
+{
+  "type": "FeatureCollection",
+  "crs_srid": 4490,
+  "geom_version": "synthetic-public-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 1,
+        "BH": "DEMO-001",
+        "SZDL": "演示道路 1",
+        "CL": "Ductile Iron",
+        "GJ": 400,
+        "PIPEAGE": 22,
+        "PRESS": 0.37,
+        "FLOW": 46.8,
+        "RISK": 45,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.004,
+            30.0
+          ],
+          [
+            111.008,
+            30.001
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 2,
+        "BH": "DEMO-002",
+        "SZDL": "演示道路 1",
+        "CL": "Cast Iron",
+        "GJ": 500,
+        "PIPEAGE": 29,
+        "PRESS": 0.38,
+        "FLOW": 50.4,
+        "RISK": 58,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.008,
+            30.0
+          ],
+          [
+            111.012,
+            30.002
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 3,
+        "BH": "DEMO-003",
+        "SZDL": "演示道路 1",
+        "CL": "Ductile Iron",
+        "GJ": 600,
+        "PIPEAGE": 36,
+        "PRESS": 0.39,
+        "FLOW": 54.0,
+        "RISK": 71,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.012,
+            30.0
+          ],
+          [
+            111.016,
+            30.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 4,
+        "BH": "DEMO-004",
+        "SZDL": "演示道路 1",
+        "CL": "Cast Iron",
+        "GJ": 300,
+        "PIPEAGE": 43,
+        "PRESS": 0.4,
+        "FLOW": 57.6,
+        "RISK": 84,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.016,
+            30.0
+          ],
+          [
+            111.02,
+            30.001
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 5,
+        "BH": "DEMO-005",
+        "SZDL": "演示道路 1",
+        "CL": "Ductile Iron",
+        "GJ": 400,
+        "PIPEAGE": 50,
+        "PRESS": 0.41,
+        "FLOW": 61.2,
+        "RISK": 40,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.02,
+            30.0
+          ],
+          [
+            111.024,
+            30.002
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 6,
+        "BH": "DEMO-006",
+        "SZDL": "演示道路 1",
+        "CL": "Cast Iron",
+        "GJ": 500,
+        "PIPEAGE": 57,
+        "PRESS": 0.42,
+        "FLOW": 64.8,
+        "RISK": 53,
+        "ACCID": 1,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.0,
+            30.0
+          ],
+          [
+            111.004,
+            30.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 7,
+        "BH": "DEMO-007",
+        "SZDL": "演示道路 2",
+        "CL": "Ductile Iron",
+        "GJ": 600,
+        "PIPEAGE": 20,
+        "PRESS": 0.43,
+        "FLOW": 68.4,
+        "RISK": 66,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.004,
+            30.004
+          ],
+          [
+            111.008,
+            30.005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 8,
+        "BH": "DEMO-008",
+        "SZDL": "演示道路 2",
+        "CL": "Cast Iron",
+        "GJ": 300,
+        "PIPEAGE": 27,
+        "PRESS": 0.44,
+        "FLOW": 72.0,
+        "RISK": 79,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.008,
+            30.004
+          ],
+          [
+            111.012,
+            30.006
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 9,
+        "BH": "DEMO-009",
+        "SZDL": "演示道路 2",
+        "CL": "Ductile Iron",
+        "GJ": 400,
+        "PIPEAGE": 34,
+        "PRESS": 0.45,
+        "FLOW": 75.6,
+        "RISK": 35,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.012,
+            30.004
+          ],
+          [
+            111.016,
+            30.004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 10,
+        "BH": "DEMO-010",
+        "SZDL": "演示道路 2",
+        "CL": "Cast Iron",
+        "GJ": 500,
+        "PIPEAGE": 41,
+        "PRESS": 0.46,
+        "FLOW": 79.2,
+        "RISK": 48,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.016,
+            30.004
+          ],
+          [
+            111.02,
+            30.005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 11,
+        "BH": "DEMO-011",
+        "SZDL": "演示道路 2",
+        "CL": "Ductile Iron",
+        "GJ": 600,
+        "PIPEAGE": 48,
+        "PRESS": 0.47,
+        "FLOW": 82.8,
+        "RISK": 61,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.02,
+            30.004
+          ],
+          [
+            111.024,
+            30.006
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 12,
+        "BH": "DEMO-012",
+        "SZDL": "演示道路 2",
+        "CL": "Cast Iron",
+        "GJ": 300,
+        "PIPEAGE": 55,
+        "PRESS": 0.48,
+        "FLOW": 86.4,
+        "RISK": 74,
+        "ACCID": 1,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.0,
+            30.004
+          ],
+          [
+            111.004,
+            30.004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 13,
+        "BH": "DEMO-013",
+        "SZDL": "演示道路 3",
+        "CL": "Ductile Iron",
+        "GJ": 400,
+        "PIPEAGE": 18,
+        "PRESS": 0.49,
+        "FLOW": 90.0,
+        "RISK": 87,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.004,
+            30.008
+          ],
+          [
+            111.008,
+            30.009
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 14,
+        "BH": "DEMO-014",
+        "SZDL": "演示道路 3",
+        "CL": "Cast Iron",
+        "GJ": 500,
+        "PIPEAGE": 25,
+        "PRESS": 0.5,
+        "FLOW": 93.6,
+        "RISK": 43,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.008,
+            30.008
+          ],
+          [
+            111.012,
+            30.01
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 15,
+        "BH": "DEMO-015",
+        "SZDL": "演示道路 3",
+        "CL": "Ductile Iron",
+        "GJ": 600,
+        "PIPEAGE": 32,
+        "PRESS": 0.51,
+        "FLOW": 97.2,
+        "RISK": 56,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.012,
+            30.008
+          ],
+          [
+            111.016,
+            30.008
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 16,
+        "BH": "DEMO-016",
+        "SZDL": "演示道路 3",
+        "CL": "Cast Iron",
+        "GJ": 300,
+        "PIPEAGE": 39,
+        "PRESS": 0.52,
+        "FLOW": 100.8,
+        "RISK": 69,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.016,
+            30.008
+          ],
+          [
+            111.02,
+            30.009
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 17,
+        "BH": "DEMO-017",
+        "SZDL": "演示道路 3",
+        "CL": "Ductile Iron",
+        "GJ": 400,
+        "PIPEAGE": 46,
+        "PRESS": 0.53,
+        "FLOW": 104.4,
+        "RISK": 82,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.02,
+            30.008
+          ],
+          [
+            111.024,
+            30.01
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 18,
+        "BH": "DEMO-018",
+        "SZDL": "演示道路 3",
+        "CL": "Cast Iron",
+        "GJ": 500,
+        "PIPEAGE": 53,
+        "PRESS": 0.54,
+        "FLOW": 108.0,
+        "RISK": 38,
+        "ACCID": 1,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.0,
+            30.008
+          ],
+          [
+            111.004,
+            30.008
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 19,
+        "BH": "DEMO-019",
+        "SZDL": "演示道路 4",
+        "CL": "Ductile Iron",
+        "GJ": 600,
+        "PIPEAGE": 16,
+        "PRESS": 0.55,
+        "FLOW": 111.6,
+        "RISK": 51,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.004,
+            30.012
+          ],
+          [
+            111.008,
+            30.013
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 20,
+        "BH": "DEMO-020",
+        "SZDL": "演示道路 4",
+        "CL": "Cast Iron",
+        "GJ": 300,
+        "PIPEAGE": 23,
+        "PRESS": 0.56,
+        "FLOW": 115.2,
+        "RISK": 64,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.008,
+            30.012
+          ],
+          [
+            111.012,
+            30.014
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 21,
+        "BH": "DEMO-021",
+        "SZDL": "演示道路 4",
+        "CL": "Ductile Iron",
+        "GJ": 400,
+        "PIPEAGE": 30,
+        "PRESS": 0.57,
+        "FLOW": 118.8,
+        "RISK": 77,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.012,
+            30.012
+          ],
+          [
+            111.016,
+            30.012
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 22,
+        "BH": "DEMO-022",
+        "SZDL": "演示道路 4",
+        "CL": "Cast Iron",
+        "GJ": 500,
+        "PIPEAGE": 37,
+        "PRESS": 0.58,
+        "FLOW": 122.4,
+        "RISK": 33,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.016,
+            30.012
+          ],
+          [
+            111.02,
+            30.013
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 23,
+        "BH": "DEMO-023",
+        "SZDL": "演示道路 4",
+        "CL": "Ductile Iron",
+        "GJ": 600,
+        "PIPEAGE": 44,
+        "PRESS": 0.59,
+        "FLOW": 126.0,
+        "RISK": 46,
+        "ACCID": 0,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.02,
+            30.012
+          ],
+          [
+            111.024,
+            30.014
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 24,
+        "BH": "DEMO-024",
+        "SZDL": "演示道路 4",
+        "CL": "Cast Iron",
+        "GJ": 300,
+        "PIPEAGE": 51,
+        "PRESS": 0.6,
+        "FLOW": 129.6,
+        "RISK": 59,
+        "ACCID": 1,
+        "REPCO2": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.0,
+            30.012
+          ],
+          [
+            111.004,
+            30.012
+          ]
+        ]
+      }
+    }
+  ]
+}

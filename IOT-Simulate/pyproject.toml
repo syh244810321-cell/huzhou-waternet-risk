@@ -1,0 +1,11 @@
+[project]
+name = "iot-simulate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "paho-mqtt>=2.1.0",
+    "pymodbus>=3.13.1",
+    "psycopg2-binary>=2.9.10",
+]

@@ -1,0 +1,15 @@
+# 压力调度 - 用户自定义配置（可读写，接口修改后持久化写入此文件）
+# 首次启动时若外部 config.yml 不存在，将从 classpath 模板复制；字段缺失时自动兜底 default-config.yml
+pressure-config:
+  global-upper: 1.5
+  global-lower: 0.25
+  fluctuate-tol: 0.12
+  zone-list:
+    1:
+      zone-upper: 1.4
+      zone-lower: 0.3
+      zone-status: true
+    2:
+      zone-upper: 1.5
+      zone-lower: 0.28
+      zone-status: false
